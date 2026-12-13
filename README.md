@@ -22,7 +22,7 @@
 
 ---
 
-> **Status: finished.** ChatAPI is complete and no longer under active development. No new features are planned.
+> **Archived.** ChatAPI is complete and no longer maintained. I no longer use it, and I've moved my open source time to other projects. The code and docs stay up as a reference: fork it if you want to build on it.
 
 ChatAPI is a self-hosted messaging server for apps where AI participates in conversations. It handles real-time delivery, message history, presence, typing indicators, and LLM streaming — so you focus on your product, not the plumbing.
 
