@@ -22,6 +22,8 @@
 
 ---
 
+> **Status: finished.** ChatAPI is complete and no longer under active development. No new features are planned.
+
 ChatAPI is a self-hosted messaging server for apps where AI participates in conversations. It handles real-time delivery, message history, presence, typing indicators, and LLM streaming — so you focus on your product, not the plumbing.
 
 Users connect over WebSocket. When a message is sent in a room that has a bot, ChatAPI calls your backend webhook to get the system prompt, then calls the LLM and streams the response back token by token. Your backend stays in control of context — RAG results, customer data, escalation logic — without managing a separate agent process.
